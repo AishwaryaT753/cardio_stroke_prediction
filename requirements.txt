@@ -2,4 +2,7 @@ flask
 numpy
 pandas
 scikit-learn
+matplotlib
+tensorflow
+keras
 gunicorn
